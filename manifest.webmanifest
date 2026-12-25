@@ -1,0 +1,19 @@
+{
+  "name": "Fiche de personnage JDR",
+  "short_name": "Fiche JDR",
+  "description": "Fiche de personnage, aide de jeu et carte interactive.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14162b",
+  "theme_color": "#14162b",
+  "icons": [
+    {
+      "src": "assets/Image/onglet.png",
+      "sizes": "180x203",
+      "type": "image/png"
+    }
+  ]
+}
